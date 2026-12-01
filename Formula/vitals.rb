@@ -1,28 +1,28 @@
 class Vitals < Formula
   desc "Health checks and a simpler ./gradlew for Kotlin Multiplatform projects"
   homepage "https://github.com/HiIamTommy/kmp-vitals"
-  version "0.3.0"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/HiIamTommy/kmp-vitals/releases/download/v0.3.0/vitals-aarch64-apple-darwin.tar.gz"
-      sha256 "bca9685b3cdf534afad03d59216834ccfc89d16199dc800014101b0462aa9796"
+      url "https://github.com/HiIamTommy/kmp-vitals/releases/download/v0.10.0/vitals-aarch64-apple-darwin.tar.gz"
+      sha256 "e0a41fecadf7ea3bacd59889cc5470921a2331dfefc9d3cef895a12159598e5b"
     end
     on_intel do
-      url "https://github.com/HiIamTommy/kmp-vitals/releases/download/v0.3.0/vitals-x86_64-apple-darwin.tar.gz"
-      sha256 "40cf2fe8900e0f2f570978671c2cbe1af83f4d525e9b44ec14d3b79954f357db"
+      url "https://github.com/HiIamTommy/kmp-vitals/releases/download/v0.10.0/vitals-x86_64-apple-darwin.tar.gz"
+      sha256 "50fcaac854468f331708ab1683c7163ae39f71549ef5b7ea20b8531f91ed2cf3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/HiIamTommy/kmp-vitals/releases/download/v0.3.0/vitals-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9b3826606188467eee69ca8898ef1e9a5978bc46590dc348729bc61261a477a3"
+      url "https://github.com/HiIamTommy/kmp-vitals/releases/download/v0.10.0/vitals-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b4343cabbe98d21b6d375369e1c7035b58952a098a142935a0954bb9630884ba"
     end
     on_intel do
-      url "https://github.com/HiIamTommy/kmp-vitals/releases/download/v0.3.0/vitals-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "cb22a73c68015b19a4860eef211ee98fd977b2fcb7cc7c3ef665943ce1358b44"
+      url "https://github.com/HiIamTommy/kmp-vitals/releases/download/v0.10.0/vitals-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3f8a964be45c6b7fe8ea8fde95cb50427e43cd729e8dc933231a7c6b1a6f588b"
     end
   end
 
